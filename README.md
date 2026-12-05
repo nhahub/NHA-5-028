@@ -1,6 +1,6 @@
 # Banking Data Warehouse: Databricks ELT, Star Schema and Credit Risk Scoring
 
-Graduation project for the **DEPI** program, by **Youssef**.
+Graduation project for the **DEPI** program.
 
 An end-to-end data engineering project for a retail bank. Five raw CSV files are loaded into **Databricks**, cleaned and modeled through a **bronze / silver / gold (medallion)** architecture, and served as a star schema with a rule-based **customer credit risk score**. The results are explored in **Power BI** and in a small **Flask** dashboard.
 

@@ -1,3 +1,4 @@
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-06 at 12 15 57 AM" src="https://github.com/user-attachments/assets/92125d9a-ca28-402e-be5d-9fc4486c862a" />
 # Banking Data Warehouse: Databricks ELT, Star Schema and Credit Risk Scoring
 
 Graduation project for the **DEPI** program.
